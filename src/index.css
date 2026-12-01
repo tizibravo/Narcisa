@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --color-obsidian: #0B0B0C;
+  --color-charcoal: #141416;
+  --color-ivory: #F6F6F4;
+  --color-stone: #E5E3DD;
+  --color-champagne: #C6A87C;
+  --color-champagne-dark: #9B7E53;
+}
+
+@layer base {
+  html,
+  body {
+    overflow-x: clip;
+    font-family: var(--font-sans);
+    background-color: #0B0B0C;
+    color: #F6F6F4;
+    scroll-behavior: smooth;
+  }
+
+  /* Desactiva smooth nativo cuando Lenis está activo en desktop */
+  html.lenis,
+  html.lenis body {
+    height: auto;
+  }
+
+  .lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Utilidad para filetes editoriales ultra-precisos */
+.hairline-dark {
+  border-color: rgba(246, 246, 244, 0.14);
+}
+
+.hairline-light {
+  border-color: rgba(11, 11, 12, 0.14);
+}
